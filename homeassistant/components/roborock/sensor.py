@@ -152,6 +152,14 @@ SENSOR_DESCRIPTIONS = [
         ),
     ),
     RoborockSensorDescription(
+        key="dust_collection_time_left",
+        translation_key="dust_collection_time_left",
+        value_fn=lambda data: data.consumable.dust_collection_time_left,
+        entity_category=EntityCategory.DIAGNOSTIC,
+        is_dock_entity=True,
+        support_fn=lambda api: api.device_features.dock_features.is_collectable,
+    ),
+    RoborockSensorDescription(
         native_unit_of_measurement=UnitOfTime.HOURS,
         key="strainer_time_left",
         device_class=SensorDeviceClass.DURATION,

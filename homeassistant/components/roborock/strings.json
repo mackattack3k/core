@@ -69,6 +69,9 @@
       "dirty_box_full": {
         "name": "Dirty water box"
       },
+      "dust_bag_full": {
+        "name": "Dust bag"
+      },
       "in_cleaning": {
         "name": "Cleaning"
       },
@@ -428,6 +431,9 @@
           "waste_water_tank_full": "Waste water tank full",
           "water_empty": "Water empty"
         }
+      },
+      "dust_collection_time_left": {
+        "name": "Dust bag emptyings left"
       },
       "filter_life": {
         "name": "Filter time used"

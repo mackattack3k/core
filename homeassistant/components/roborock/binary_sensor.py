@@ -121,6 +121,15 @@ BINARY_SENSOR_DESCRIPTIONS = [
         ),
     ),
     RoborockBinarySensorDescription(
+        key="dust_bag_full",
+        translation_key="dust_bag_full",
+        device_class=BinarySensorDeviceClass.PROBLEM,
+        entity_category=EntityCategory.DIAGNOSTIC,
+        value_fn=lambda data: data.status.dust_bag_status,
+        is_dock_entity=True,
+        support_fn=lambda api: api.device_features.dock_features.is_collectable,
+    ),
+    RoborockBinarySensorDescription(
         key="in_cleaning",
         translation_key="in_cleaning",
         device_class=BinarySensorDeviceClass.RUNNING,

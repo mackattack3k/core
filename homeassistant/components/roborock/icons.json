@@ -4,6 +4,9 @@
       "clean_fluid_empty": {
         "default": "mdi:spray-bottle"
       },
+      "dust_bag_full": {
+        "default": "mdi:delete-variant"
+      },
       "in_cleaning": {
         "default": "mdi:vacuum"
       },
@@ -74,6 +77,9 @@
       },
       "dock_error": {
         "default": "mdi:garage-open"
+      },
+      "dust_collection_time_left": {
+        "default": "mdi:delete-variant"
       },
       "filter_time_left": {
         "default": "mdi:air-filter"

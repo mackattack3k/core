@@ -1937,6 +1937,56 @@
     'state': 'ok',
   })
 # ---
+# name: test_sensors[sensor.roborock_s7_2_dock_dust_bag_emptyings_left-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('roborock', 'device_2_dock')]>,
+    'disabled_by': None,
+    'domain': 'sensor',
+    'entity_category': <EntityCategory.DIAGNOSTIC: 'diagnostic'>,
+    'entity_id': 'sensor.roborock_s7_2_dock_dust_bag_emptyings_left',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Dust bag emptyings left',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Dust bag emptyings left',
+    'platform': 'roborock',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'dust_collection_time_left',
+    'unique_id': 'dust_collection_time_left_device_2',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_sensors[sensor.roborock_s7_2_dock_dust_bag_emptyings_left-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Roborock S7 2 Dock Dust bag emptyings left',
+    }),
+    'context': <ANY>,
+    'entity_id': 'sensor.roborock_s7_2_dock_dust_bag_emptyings_left',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': '65',
+  })
+# ---
 # name: test_sensors[sensor.roborock_s7_2_dock_mop_drying_remaining_time-entry]
   EntityRegistryEntrySnapshot({
     'aliases': list([
@@ -3200,6 +3250,56 @@
     'last_reported': <ANY>,
     'last_updated': <ANY>,
     'state': 'ok',
+  })
+# ---
+# name: test_sensors[sensor.roborock_s7_maxv_dock_dust_bag_emptyings_left-entry]
+  EntityRegistryEntrySnapshot({
+    'aliases': list([
+      None,
+    ]),
+    'area_id': None,
+    'capabilities': None,
+    'config_entry_id': <ANY>,
+    'config_subentry_id': None,
+    'device_class': None,
+    'device_id': <DeviceEntry identifiers=[('roborock', 'abc123_dock')]>,
+    'disabled_by': None,
+    'domain': 'sensor',
+    'entity_category': <EntityCategory.DIAGNOSTIC: 'diagnostic'>,
+    'entity_id': 'sensor.roborock_s7_maxv_dock_dust_bag_emptyings_left',
+    'has_entity_name': True,
+    'hidden_by': None,
+    'icon': None,
+    'id': <ANY>,
+    'labels': set({
+    }),
+    'name': None,
+    'object_id_base': 'Dust bag emptyings left',
+    'options': dict({
+    }),
+    'original_device_class': None,
+    'original_icon': None,
+    'original_name': 'Dust bag emptyings left',
+    'platform': 'roborock',
+    'previous_unique_id': None,
+    'suggested_object_id': None,
+    'supported_features': 0,
+    'translation_key': 'dust_collection_time_left',
+    'unique_id': 'dust_collection_time_left_abc123',
+    'unit_of_measurement': None,
+  })
+# ---
+# name: test_sensors[sensor.roborock_s7_maxv_dock_dust_bag_emptyings_left-state]
+  StateSnapshot({
+    'attributes': ReadOnlyDict({
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Roborock S7 MaxV Dock Dust bag emptyings left',
+    }),
+    'context': <ANY>,
+    'entity_id': 'sensor.roborock_s7_maxv_dock_dust_bag_emptyings_left',
+    'last_changed': <ANY>,
+    'last_reported': <ANY>,
+    'last_updated': <ANY>,
+    'state': '65',
   })
 # ---
 # name: test_sensors[sensor.roborock_s7_maxv_dock_mop_drying_remaining_time-entry]
